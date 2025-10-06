@@ -42,7 +42,7 @@ return [
         ],
 
         'api' => [
-        'driver' => 'session', // ✅ importante
+        'driver' => 'session',
         'provider' => 'users',
     ],
     ],
